@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "meleon",
+  "version": "1.0.0",
+  "description": "Make images, video and films from your agent. Adds the Meleon connection and a Skill that teaches the agent to use it.",
+  "homepage": "https://meleon.ai/install/",
+  "license": "MIT"
+}

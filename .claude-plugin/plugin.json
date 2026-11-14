@@ -1,0 +1,15 @@
+{
+  "name": "meleon",
+  "version": "1.0.0",
+  "description": "Make images, video and films from your agent. Adds the Meleon connection (sign in once in your browser) and a Skill that teaches the agent to price work before spending and to follow Meleon's recipes.",
+  "author": { "name": "Meleon", "url": "https://meleon.ai" },
+  "homepage": "https://meleon.ai/install/",
+  "repository": "https://github.com/meleon-ai/meleon",
+  "license": "MIT",
+  "keywords": ["images", "video", "film", "generative media", "mcp"],
+  "privacyPolicyUrl": "https://meleon.ai/privacy/",
+  "termsOfServiceUrl": "https://meleon.ai/terms/",
+  "supportUrl": "mailto:hello@meleon.ai",
+  "documentationUrl": "https://meleon.ai/install/",
+  "icon": "https://meleon.ai/icon-512.png"
+}

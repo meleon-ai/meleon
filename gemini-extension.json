@@ -1,0 +1,11 @@
+{
+  "name": "meleon",
+  "version": "1.0.0",
+  "description": "Make images, video and films from Gemini CLI with Meleon.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "meleon": {
+      "httpUrl": "https://meleon.ai/mcp"
+    }
+  }
+}

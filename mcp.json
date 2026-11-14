@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "meleon": {
+      "type": "streamable-http",
+      "url": "https://meleon.ai/mcp"
+    }
+  }
+}

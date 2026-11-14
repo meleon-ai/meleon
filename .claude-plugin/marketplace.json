@@ -1,0 +1,12 @@
+{
+  "name": "meleon",
+  "owner": { "name": "Meleon", "url": "https://meleon.ai" },
+  "description": "Meleon for Claude Code: images, video and films from your agent.",
+  "plugins": [
+    {
+      "name": "meleon",
+      "source": "./",
+      "description": "The Meleon connection and a Skill that teaches your agent to use it."
+    }
+  ]
+}

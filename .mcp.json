@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "meleon": {
+      "type": "http",
+      "url": "https://meleon.ai/mcp"
+    }
+  }
+}
