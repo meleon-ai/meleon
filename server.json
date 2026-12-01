@@ -3,7 +3,7 @@
   "name": "ai.meleon/meleon",
   "title": "Meleon",
   "description": "Images, video and films for any AI agent: one connection, a price before every run, refunds on failure, results kept.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://meleon.ai",
   "remotes": [
     {

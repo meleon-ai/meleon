@@ -1,3 +1,4 @@
+<!-- The source of the public repo https://github.com/meleon-ai/meleon. Change it here, then copy it there. -->
 # Meleon for your agent
 
 Meleon lets your AI agent make images, video and films. This package adds the Meleon connection to your agent, plus one Skill that teaches the agent to show the price before spending, to wait for videos properly and to follow Meleon's tested recipes. You sign in once in your browser with Google or your email, and new accounts start with 100 free credits.

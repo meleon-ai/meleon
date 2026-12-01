@@ -1,7 +1,7 @@
 {
   "name": "meleon",
-  "version": "1.0.0",
-  "description": "Make images, video and films from your agent. Adds the Meleon connection (sign in once in your browser) and a Skill that teaches the agent to price work before spending and to follow Meleon's recipes.",
+  "version": "1.1.0",
+  "description": "Make images, video, films and InkReel animated story Shorts from your agent. Adds the Meleon connection (sign in once in your browser) and a Skill that shows prices before spending and uses Meleon's recipes.",
   "author": { "name": "Meleon", "url": "https://meleon.ai" },
   "homepage": "https://meleon.ai/install/",
   "repository": "https://github.com/meleon-ai/meleon",
